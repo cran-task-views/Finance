@@ -3,7 +3,7 @@ name: Finance
 topic: Empirical Finance
 maintainer: Dirk Eddelbuettel
 email: Dirk.Eddelbuettel@R-project.org
-version: 2026-09-20
+version: 2026-12-09
 source: https://github.com/cran-task-views/Finance/
 ---
 
@@ -108,8 +108,8 @@ Views](https://github.com/cran-task-views) repo for details.
     different aspect of empirical and computational finance.
 -   The `r pkg("RQuantLib")` package provides several option-pricing functions as well as some
     fixed-income functionality from the QuantLib project to R. The `r pkg("RcppQuantuccia")`
-    provides a smaller subset of QuantLib functionality as a header-only library; at current only
-    some calendaring functionality is exposed.
+    was an initial implementation of the calendar bindings. The actively-maintained `r pkg("qlcal")`
+    package is now generally preferred for QuantLib calendar functionality.
 -   The `r pkg("quantmod")` package offers a number of functions for quantitative modelling in
     finance as well as data acquisition, plotting and other utilities.
 -   The `r pkg("backtest")` offers tools to explore portfolio-based hypotheses about financial
