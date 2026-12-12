@@ -300,12 +300,9 @@ Views](https://github.com/cran-task-views) repo for details.
 -   Data from Kenneth French's website can be downloaded with package `r pkg("frenchdata")`. 
     Individual datasets can also be downloaded with function `French` in package `r pkg("NMOF")`.
 -   Exchange data can be accessed (with a free API subscription) via package `r pkg("freecurrencyapi")`.
--   Data from the Federal Reserve Economic Data (FRED) database of the Federal Reserve Bank
-    of St. Louis, including real-time and vintage data from ALFRED, can be accessed (with a
-    free API key) via package `r pkg("fred")`.
--   Data published by the Bank of England, including Bank Rate, SONIA, gilt yields and yield
-    curves, exchange rates, mortgage rates, and MPC voting records, can be downloaded with
-    package `r pkg("boe")`.
+-   Data from central bank databases can be downloaded with packages `r pkg("fred")` (FRED and
+    ALFRED from the Federal Reserve Bank of St. Louis, with a free API key) and `r pkg("boe")`
+    (Bank of England).
 
 
 ### Links
